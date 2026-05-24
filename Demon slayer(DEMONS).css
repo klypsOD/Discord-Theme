@@ -1,0 +1,30 @@
+/**
+ * @name Demon Slayer
+ * @author klyps
+ * @version 1.4.X
+ * @description A Demon Slayer Theme
+ */
+
+@import url('https://raw.githack.com/VaporousCreeper/BetterDiscord-ThemesAndPlugins/master/Themes/GGO_Kirito/core.css');
+
+:root{
+     --background: url('https://images8.alphacoders.com/136/thumb-1920-1362372.png');
+     --activetext-colour: white;
+     --primary1-colour: rgba(255, 0, 0, 0);
+     --primary2-colour: rgba(255, 0, 0, 0.404);
+     --primary3-colour: rgba(100,0,0,0.6);
+     --primary4-colour: rgba(100,0,0,0.4);
+ 
+     --secondary1-colour: rgba(50,50,50,0.3);
+     --secondary2-colour: rgba(100,100,100,0.5);
+     --secondary3-colour: rgba(0,0,0,0.6);
+     --secondary4-colour: rgba(0,0,0,0.3);
+     --font: montserrat;
+}
+  
+/*
+Theme Owned and Made by VaporousCreeper#9514
+  
+Background Img: https://wall.alphacoders.com/big.php?i=1362372
+The items above are not owned by me, They go to there respected owners 
+*/
